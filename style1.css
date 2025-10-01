@@ -1,0 +1,95 @@
+/* Import font agar tetap konsisten */
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap');
+
+body {
+  font-family: 'DynaPuff', cursive;
+  background-color: #f8f5fc; /* ungu muda pastel */
+  margin: 0;
+  padding: 0;
+  color: #3a2d4f;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #d8b4f8 !important; /* ungu pastel */
+}
+
+.navbar .navbar-brand {
+  font-weight: bold;
+  color: #3a2d4f !important;
+}
+
+.navbar .nav-link {
+  color: #3a2d4f !important;
+}
+
+.navbar .nav-link:hover {
+  color: #6d28d9 !important; /* ungu lebih gelap saat hover */
+}
+
+.btn-outline-success {
+  border-color: #a78bfa;
+  color: #6d28d9;
+}
+
+.btn-outline-success:hover {
+  background-color: #a78bfa;
+  color: white;
+}
+
+/* Hero section */
+.proweb {
+  padding: 60px 0;
+}
+
+.proweb h1 {
+  color: #4c1d95;
+  font-size: 2.5rem;
+}
+
+.proweb p {
+  color: #5b4b7a;
+  font-size: 1.1rem;
+}
+
+.btn-signup {
+  background-color: #a78bfa;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.btn-signup:hover {
+  background-color: #6d28d9;
+  color: white;
+}
+
+/* Card makanan */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(80, 64, 155, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  color: #4c1d95;
+  font-weight: bold;
+}
+
+.card-text {
+  color: #5b4b7a;
+}
+
+.card-footer {
+  background-color: #f3e8ff; /* ungu pastel lembut */
+  border-top: none;
+  font-weight: bold;
+  color: #6d28d9;
+}
